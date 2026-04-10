@@ -1,0 +1,31 @@
+### **What is a Promise?**
+A **Promise** is an object representing the **eventual result** of an asynchronous operation. Think of it as a placeholder for a value that hasn't arrived yet.
+
+---
+### **3 States**
+1.  **Pending:** Initial state (waiting for the task to finish).
+2.  **Fulfilled:** Task completed successfully.
+3.  **Rejected:** Task failed.
+
+---
+### **Key Benefits**
+* **Avoids Callback Hell:** Prevents deeply nested code.
+* **Readability:** Makes async code look cleaner and more organized.
+* **Error Handling:** Allows you to catch errors for multiple steps in one place using `.catch()`.
+
+---
+
+### **Quick Syntax**
+```javascript
+const myPromise = new Promise((resolve, reject) => {
+  let success = true;
+  if (success) resolve("Done!");
+  else reject("Error!");
+});
+
+myPromise
+  .then(res => console.log(res))   // Handles success
+  .catch(err => console.log(err)); // Handles failure
+```
+
+**Interview Summary:** "It’s a cleaner way to handle tasks that take time, like API calls, by providing a success/failure blueprint instead of nesting functions."
