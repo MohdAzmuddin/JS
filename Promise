@@ -28,4 +28,11 @@ myPromise
   .catch(err => console.log(err)); // Handles failure
 ```
 
-**Interview Summary:** "It’s a cleaner way to handle tasks that take time, like API calls, by providing a success/failure blueprint instead of nesting functions."
+Since you're prepping for an interview, you should be ready for the "Big Three" questions that almost always follow a discussion about Promises.1. What is "Callback Hell" and how do Promises fix it?The Problem: When you nest multiple asynchronous functions inside each other, the code grows horizontally (the "Pyramid of Doom"), making it impossible to read or debug.The Fix: Promises allow Chaining. Instead of nesting, you return a new Promise and use a flat chain of .then() blocks.2. What is the difference between Promise.all() and Promise.allSettled()?This is a very common technical filter question.FeaturePromise.all()Promise.allSettled()BehaviorFails fast. If one promise rejects, the whole thing fails immediately.Waits for all promises to finish, regardless of success or failure.Use CaseWhen you need all data for the page to work.When you want to show what loaded and maybe an error for what didn't.3. Explain Async/Await vs. Promises.The Truth: Async/Await is just "Syntactic Sugar" for Promises. It is built on top of them.The Difference:Promises: Use .then() and .catch() callbacks.Async/Await: Uses a try/catch block. It makes asynchronous code look synchronous (read from top to bottom), which is much easier for humans to follow.
+
+
+
+
+
+
+
